@@ -1,5 +1,4 @@
 # USTC-Software 2013 Wiki
-[![pages-build-deployment](https://github.com/monetjoe/ustc_software2013_wiki/actions/workflows/pages/pages-build-deployment/badge.svg?branch=main)](https://github.com/monetjoe/ustc_software2013_wiki/actions/workflows/pages/pages-build-deployment)
 [![github](https://img.shields.io/badge/GitHub-USTC--Software2013-34495e.svg)](https://github.com/igemsoftware/USTC-Software2013)
 [![license](https://img.shields.io/github/license/monetjoe/ustc_software2013_wiki)](./LICENSE)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/94248f87-ed0b-49c7-b3a7-b999db88815b/deploy-status)](https://ustc-soft2013.netlify.app)
